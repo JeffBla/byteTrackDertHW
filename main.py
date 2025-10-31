@@ -6,7 +6,7 @@ from torch import nn, Tensor
 from torchmetrics.detection import IntersectionOverUnion as IoU
 from torchmetrics.regression import CosineSimilarity
 
-from byteTracking import ByteStyleHungarianTracker
+from byteTrack import ByteStyleHungarianTracker
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
